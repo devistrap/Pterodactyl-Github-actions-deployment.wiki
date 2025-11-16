@@ -1,0 +1,1 @@
+Made under the MIT license, resources may be used and republished freely. However copying and duplicating will not be tolerated :). 
