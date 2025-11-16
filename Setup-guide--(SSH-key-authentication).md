@@ -10,7 +10,7 @@ In your git repo navigate to Settings -> Security -> Secrets and variables -> Ac
 For the following 4 variables make a repository secret:
 * SERVER_HOST _The ip of the server where the pterodactyl instance is located_
 * SERVER_USERNAME _The username used to logged in to server using ssh_
-* SERVER_PASSWORD _The password used to logged in to the server using ssh_
+* SERVER_SSH_KEY _The private key used to logged in to the server using ssh_
 * SERVER_PORT _The port of where ssh is running on, default is 22_
 
 ## Step 3
