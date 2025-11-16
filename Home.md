@@ -1,4 +1,4 @@
-# Welcome to Wiki
+# Welcome to the setup guide
 
 Here i'll shortly explain how you can setup this pipeline.
 
